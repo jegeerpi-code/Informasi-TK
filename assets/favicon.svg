@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="academyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142B4A" />
+      <stop offset="100%" stop-color="#0D1D33" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="50%" stop-color="#F4B942" />
+      <stop offset="100%" stop-color="#D99B26" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Background Shield / Rounded Rectangle -->
+  <rect x="24" y="24" width="464" height="464" rx="100" fill="url(#academyGrad)" filter="url(#shadow)" stroke="#2563EB" stroke-width="6"/>
+
+  <!-- Inner Gold Accent Border -->
+  <rect x="44" y="44" width="424" height="424" rx="84" fill="none" stroke="url(#goldGrad)" stroke-width="4" stroke-opacity="0.6"/>
+
+  <!-- Stylized Ridge Peaks & Book / Crest -->
+  <g transform="translate(256, 260)">
+    <!-- Mountain Ridges / Book Pages -->
+    <path d="M-120 70 L0 -20 L120 70 L90 85 L0 25 L-90 85 Z" fill="url(#goldGrad)" />
+    
+    <!-- Academic Cap / Mortarboard -->
+    <polygon points="0,-120 130,-65 0,-10 -130,-65" fill="#FFFFFF" />
+    <polygon points="0,-105 105,-65 0,-25 -105,-65" fill="url(#goldGrad)" />
+    <path d="M-70,-40 L-70,5 C-70,35 70,35 70,5 L70,-40" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+    
+    <!-- Tassel -->
+    <path d="M85,-60 Q105,-30 110,10" fill="none" stroke="#F4B942" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="110" cy="18" r="8" fill="#F4B942" />
+
+    <!-- Center Academic Star -->
+    <polygon points="0,-15 5,-3 17,-3 8,5 11,17 0,10 -11,17 -8,5 -17,-3 -5,-3" fill="#FFFFFF" />
+  </g>
+</svg>
